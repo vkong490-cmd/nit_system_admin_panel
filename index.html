@@ -380,8 +380,8 @@
       <div class="rounded-2xl bg-[#131917] border border-[#b8f21d]/40 p-5 sm:p-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
           <div>
-            <h2 class="text-base font-extrabold text-white">Website Update &amp; EXE Publisher (ដាក់ Update និង File EXE)</h2>
-            <p class="text-xs text-[#8e9893]">When published, users on the main website will see an Update notification with Changelog &amp; EXE Download.</p>
+            <h2 class="text-base font-extrabold text-white">Promo Banner &amp; EXE Download (ដាក់ File EXE លើប៊ូតុង Banner ខាងលើ)</h2>
+            <p class="text-xs text-[#8e9893]">Attach your .exe file (IndexedDB) or direct download URL. Clicking the white banner button on the website will download it directly — no blocking Update popup.</p>
           </div>
           <label class="inline-flex items-center gap-2 text-xs font-bold text-[#ff9b9b] cursor-pointer shrink-0">
             <input id="updForce" type="checkbox" class="w-4 h-4 accent-[#b8f21d]" /> Force Update
@@ -484,10 +484,10 @@
       engineOrigSub: '(ORIGINAL)',
       engineBoostLabel: 'NIT Engine',
       engineBoostSub: '(120 FPS BOOST)',
-      promoEnabled: false,
+      promoEnabled: true,
       promoBadge: 'NEW',
-      promoTitle: 'NIT Method Announcement',
-      promoSubtitle: 'Patch MP4 mvhd / mdhd headers directly in your browser.',
+      promoTitle: 'NIT 120FPS Desktop Enhancer',
+      promoSubtitle: 'Patch MP4 mvhd / mdhd headers locally on Windows with Drag & Drop & EN/KM UI.',
       keyApi: {
         PROJECT_ID: 'nit-key-system',
         APP_NAME: 'Nit999kpanel',
@@ -736,7 +736,7 @@
       document.getElementById('updVersion').value = cfg.update.version || '';
       document.getElementById('updTitle').value = cfg.update.title || '';
       document.getElementById('updNotes').value = cfg.update.notes || '';
-      document.getElementById('updForce').checked = !!cfg.update.force;
+      document.getElementById('updForce').checked = false;
       document.getElementById('updExeUrl').value = cfg.update.exeUrl || '';
       document.getElementById('updExeName').value = cfg.update.exeName || '';
 
@@ -922,7 +922,7 @@
       if (!ver) { showToast('Please enter a New Version (e.g. v2.1).'); return; }
       const title = document.getElementById('updTitle').value.trim() || `Update ${ver}`;
       const notes = document.getElementById('updNotes').value.trim();
-      const force = document.getElementById('updForce').checked;
+      const force = false;
       const exeUrl = document.getElementById('updExeUrl').value.trim();
       const exeName = document.getElementById('updExeName').value.trim();
 
@@ -1044,24 +1044,24 @@
         tab_branding: 'Branding & Text',
         tab_links: 'Sign-In & Socials',
         tab_api: 'Key API & Keys',
-        tab_update: 'Update & EXE',
+        tab_update: 'Banner EXE',
         tab_security: 'Security & Backup',
         btn_save: 'Save & Sync to Website',
         btn_save_links: 'Save & Sync Links',
         btn_save_api: 'Save & Sync Key API',
-        btn_publish: 'Publish Update Now'
+        btn_publish: 'Save & Set EXE Button'
       },
       KM: {
         toggle: 'EN',
         tab_branding: 'ឈ្មោះ & Logo',
         tab_links: 'លីង Sign-In & Social',
         tab_api: 'Key API & កូនសោ',
-        tab_update: 'Update & File EXE',
+        tab_update: 'ដាក់ File EXE',
         tab_security: 'សុវត្ថិភាព & Backup',
         btn_save: 'រក្សាទុក & Sync ទៅវេបសាយ',
         btn_save_links: 'រក្សាទុកលីងទាំងអស់',
         btn_save_api: 'រក្សាទុក Key API',
-        btn_publish: 'ដាក់ Update ឥឡូវនេះ'
+        btn_publish: 'រក្សាទុក File EXE លើ Banner'
       }
     };
     function applyAdminLang(lang) {
